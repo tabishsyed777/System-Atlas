@@ -1,1 +1,30 @@
-# System-Atlas
+# System Atlas
+
+**Map the system before you change it.** System Atlas is a small, local-first workspace for capturing requirements, components, interfaces, owners, and their dependencies as a portable system model.
+
+## What it does
+
+- Create and edit requirement, component, and interface records.
+- Assign ownership and connect records with dependency links.
+- Search and filter the system map.
+- Save the current map in this browser and export a versioned JSON file.
+- Hand the exported map to [Change Radar](https://github.com/tabishsyed777/Change-Radar) for a dependency impact review.
+
+## Run it
+
+Open `index.html` in a current browser. There is no build step, server, account, or external service. The app stores the map in browser `localStorage`; use **Export system map** to keep a portable backup or move it to another machine.
+
+## Data format
+
+Exports use the `system-atlas` schema, version `1`. Each item has an ID, type, title, owner, details, and an array of dependency IDs. The bundled starter records are illustrative; replace them with your real system model before using an impact report in a review.
+
+## Scope
+
+System Atlas is a manually maintained map. It does not discover architecture from source code, validate dependency direction, or enforce requirement coverage. The quality of downstream impact analysis depends on keeping this model accurate.
+
+## Related projects
+
+- [Change Radar](https://github.com/tabishsyed777/Change-Radar) — trace modeled dependencies from a proposed change.
+- [Release Ledger](https://github.com/tabishsyed777/Release-Ledger) — record verification owners, outcomes, and evidence.
+
+Released under the MIT License.

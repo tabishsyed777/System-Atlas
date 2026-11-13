@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101718"><title>System Atlas — Delivery Suite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="../index.html"><span class="mark">A</span><span>FIELDNOTES <small>SOFTWARE DELIVERY SUITE</small></span></a><span class="top-meta">01 / 03 · SYSTEM MODELING</span></header>
+  <main>
+    <section class="hero"><div class="eyebrow">PROJECT 01 <span>·</span> SYSTEM ATLAS</div><h1>See the system<br><em>before the change.</em></h1><p>Build a traceable map of requirements, components, and interfaces. Give the next decision a dependable starting point.</p><div class="hero-actions"><button class="primary" id="addItem">＋ Add system item</button><button class="quiet" id="export">Export system map ↗</button></div></section>
+    <section class="metrics" id="metrics"></section>
+    <section class="workspace"><div class="section-head"><div><div class="eyebrow">YOUR SYSTEM</div><h2>Traceability map</h2></div><div class="controls"><input id="search" type="search" placeholder="Find an item…" aria-label="Find an item"><select id="filter" aria-label="Filter item type"><option value="all">All types</option><option>Requirement</option><option>Component</option><option>Interface</option></select></div></div>
+      <div id="list" class="item-list"></div>
+      <div class="next-step"><span class="step">NEXT</span><div><strong>Run an impact review</strong><p>Export this map and import it into Change Radar to trace dependencies.</p></div><a href="../change-radar/index.html">Open Change Radar <span>↗</span></a></div>
+    </section>
+    <footer>LOCAL FIRST <span>·</span> DATA SAVED IN THIS BROWSER <span>·</span> EXPORT TO SHARE</footer>
+  </main>
+  <dialog id="editor"><form method="dialog" id="itemForm"><div class="eyebrow">SYSTEM RECORD</div><h2 id="dialogTitle">Add system item</h2><input type="hidden" id="itemId"><label>Title<input id="title" required maxlength="90" placeholder="e.g. Identity service"></label><label>Type<select id="type"><option>Requirement</option><option>Component</option><option>Interface</option></select></label><label>Owner<input id="owner" maxlength="60" placeholder="Team or role"></label><label>Details<textarea id="details" rows="3" maxlength="300" placeholder="What does this item do or require?"></textarea></label><label>Depends on<select id="dependencies" multiple size="4" aria-label="Dependencies"></select><small>Use Command or Ctrl to select multiple items.</small></label><div class="dialog-actions"><button value="cancel" class="quiet">Cancel</button><button id="save" value="default" class="primary">Save item</button></div></form></dialog>
+  <script src="app.js"></script>
+</body></html>
