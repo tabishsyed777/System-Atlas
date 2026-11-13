@@ -1,6 +1,6 @@
 # System Atlas
 
-**Map the system before you change it.** System Atlas is a small, local-first workspace for capturing requirements, components, interfaces, owners, and their dependencies as a portable system model.
+**A local-first architecture mapping workspace for traceable requirements, components, interfaces, owners, and dependency links.** Map the system before you change it, then hand the portable model to the next tool in the delivery flow.
 
 ## What it does
 
